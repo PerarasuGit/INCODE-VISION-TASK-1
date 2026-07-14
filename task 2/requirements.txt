@@ -1,0 +1,11 @@
+# Password Strength Checker Requirements
+
+# Programming Language
+
+Python >= 3.10
+
+# Standard Library Modules Used
+
+re
+
+# No external third-party packages are required.

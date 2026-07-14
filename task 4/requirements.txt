@@ -1,0 +1,13 @@
+# ==========================================================
+# Phishing Detection System Requirements
+# ==========================================================
+
+Python >= 3.10
+
+# Standard Library Modules Used
+
+re
+urllib.parse
+ipaddress
+
+# No external third-party libraries are required.
